@@ -11,6 +11,8 @@ A complete UI container system for WordPress blocks that are rendered on decoupl
 
 If you are not using WordPress / CloakWP, you only need `@cloakui/container`.
 
+For a data router that only needs column widths, import `getColumnWidths` and `getColumnsLayout` from `@cloakwp/container/columns`. This entry point runs in Node without loading the renderer plugin or the Tailwind editor integration.
+
 ## Concepts (skim once)
 
 ### Align vs size vs class

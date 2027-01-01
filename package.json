@@ -11,6 +11,11 @@
       "import": "./dist/index.js",
       "default": "./dist/index.js"
     },
+    "./columns": {
+      "types": "./dist/columnsLayout.d.ts",
+      "import": "./dist/columnsLayout.js",
+      "default": "./dist/columnsLayout.js"
+    },
     "./editor.css": "./css/editor.css",
     "./theme-json": {
       "types": "./dist/themeJson.d.ts",
