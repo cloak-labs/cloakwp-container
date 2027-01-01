@@ -15,7 +15,7 @@ import {
   resolveFlexItemWidthFraction,
   withFlexItemWidthFraction,
 } from "./flexItem.js";
-import { getColumnWidths, getColumnsLayout } from "./columnsLayout.js";
+import { getColumnWidths, getColumnsLayout } from "@cloakwp/container/columns";
 import {
   applyColumnLayoutSlot,
   applyCoreBlockLayoutSlot,
